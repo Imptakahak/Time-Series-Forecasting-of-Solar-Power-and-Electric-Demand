@@ -1,0 +1,39 @@
+[project]
+name = "time-series-forecasting-of-solar-power-and-electric-demand"
+version = "0.1.0"
+description = "End-to-end time series forecasting workflow with classical, ML, and DL models"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "seaborn",
+
+    # Classical TS
+    "statsmodels",
+
+    # ML
+    "scikit-learn",
+    "lightgbm",
+    "shap",
+
+    # DL
+    "torch==2.7.1",
+
+    # Additive model
+    "prophet",
+
+    # Notebook
+    "ipykernel>=6.29,<7",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
+explicit = true
+
+[tool.setuptools]
+packages = ["ts_solar_demand"]
